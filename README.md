@@ -7,3 +7,5 @@
 Git restore solo limpia cambios locales que aún no se han guardado en un commit, git checkout lleva temporalmente a un commit pasado para inspeccionar cómo estaba el proyecto sin crear ni borrar commits y git revert crea un commit nuevo que deshace los cambios de uno anterior, por lo que es la forma segura de verificar algo que ya se subió a GitHub.
 
 # RETO 4:
+- Link a la página de la práctica 2:
+- https://juannicolas9.github.io/miWeb_JNSM/
